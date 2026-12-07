@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ragflow"
+version = "0.1.0"
+description = "Hybrid retrieval, revision-aware scope filtering, and grounded evidence service consuming DocFlow packages for AgentFlow"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.12"
+authors = [{ name = "Deniz Eryilmaz" }]
+dependencies = [
+    "fastapi>=0.120.0",
+    "uvicorn>=0.34.0",
+    "pydantic>=2.10.0",
+    "pydantic-settings>=2.8.0",
+    "httpx>=0.28.0",
+    "numpy>=2.0.0",
+    "qdrant-client>=1.13.0",
+    "tenacity>=9.0.0",
+]
+
+[project.optional-dependencies]
+embeddings = [
+    "sentence-transformers>=3.4.0",
+]
+postgres = [
+    "sqlalchemy>=2.0.36",
+    "asyncpg>=0.30.0",
+]
+observability = [
+    "opentelemetry-api>=1.29.0",
+    "opentelemetry-sdk>=1.29.0",
+]
+dev = [
+    "pytest>=8.3.0",
+    "pytest-asyncio>=0.25.0",
+    "mypy>=1.14.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", ".", "../docflow/src", "../docflow"]
+asyncio_mode = "auto"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"

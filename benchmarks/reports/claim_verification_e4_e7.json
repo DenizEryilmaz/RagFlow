@@ -1,0 +1,20 @@
+{
+  "benchmark_suite": "m3_e4_e7",
+  "timestamp_utc": "2026-12-06T21:47:29.887131+00:00",
+  "E4_evidence_validation": {
+    "total_gold_claims_checked": 7,
+    "valid_evidence_id_rate": 1.0,
+    "numeric_unit_exact_accuracy": 1.0,
+    "adversarial_hallucinated_id_dropped": true,
+    "adversarial_wrong_numeric_or_unit_downgraded_to_unverified": true
+  },
+  "E7_update_recovery_and_purge": {
+    "crash_lease_recovery_ok": true,
+    "unpublished_snapshot_leaks": 0,
+    "stale_hits_after_delete": 0,
+    "cross_tenant_leaks": 0,
+    "purged_files": true,
+    "purged_qdrant_entries": 9,
+    "direct_deleted_evidence_blocked": true
+  }
+}

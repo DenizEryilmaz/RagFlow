@@ -1,0 +1,32 @@
+{
+  "experiment": "E6_synthesis_providers",
+  "paid_spend_usd_total": 0.0,
+  "results": [
+    {
+      "mode": "extractive_local",
+      "run_type": "real",
+      "verified_claim_rate": 1.0,
+      "numeric_exact": true,
+      "latency_ms": 0.4,
+      "paid_spend_usd": 0.0
+    },
+    {
+      "mode": "ollama_local",
+      "model_id": "gemma4:e4b-it-qat",
+      "run_type": "mock_ollama_daemon_stopped",
+      "latency_ms": 0.05,
+      "verified_claims": 1,
+      "rejected_claims": 0,
+      "parse_error": null,
+      "paid_spend_usd": 0.0
+    },
+    {
+      "mode": "groq_free_opt_in",
+      "model_id": "llama-3.1-8b-instant",
+      "run_type": "mock_no_external_api_key",
+      "verified_claims": 1,
+      "rejected_claims": 0,
+      "paid_spend_usd": 0.0
+    }
+  ]
+}

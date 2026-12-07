@@ -1,0 +1,30 @@
+{
+  "dataset": "VersionRAG/VersionQA-Legal",
+  "run_type": "real",
+  "corpus_stats": {
+    "families": 96,
+    "dated_versions": 355,
+    "indexed_chunks": 18935,
+    "index_wall_sec": 40.36
+  },
+  "query_stats": {
+    "total_version_specific_queries": 97,
+    "evaluated_with_explicit_as_of_date_and_family": 90,
+    "skipped_ambiguous_or_no_date": 7,
+    "eval_wall_sec": 55.28
+  },
+  "unfiltered_rag": {
+    "wrong_version_top1_rate": 0.9333,
+    "wrong_version_top5_slot_rate": 0.94,
+    "correct_version_hit_at_1": 0.0667,
+    "correct_version_hit_at_5": 0.2,
+    "answer_term_recall_at_5": 0.7433
+  },
+  "docflow_as_of_resolver": {
+    "wrong_version_top1_rate": 0.0,
+    "wrong_version_top5_slot_rate": 0.0,
+    "correct_version_hit_at_1": 1.0,
+    "correct_version_hit_at_5": 1.0,
+    "answer_term_recall_at_5": 0.6302
+  }
+}

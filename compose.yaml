@@ -1,0 +1,47 @@
+name: ragflow-local-v1
+
+x-common-env: &common-env
+  RAGFLOW_DOCFLOW_URL: ${RAGFLOW_DOCFLOW_URL:-http://host.docker.internal:14000}
+  RAGFLOW_QDRANT_URL: http://qdrant:6333
+  RAGFLOW_LOCAL_DEV: "1"
+  RAGFLOW_CLOUD_OPT_IN: "0"
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: ragflow
+      POSTGRES_PASSWORD: ${RAGFLOW_DB_PASSWORD:-ragflow_dev_local}
+      POSTGRES_DB: ragflow
+    ports:
+      - "127.0.0.1:15433:5432"
+    volumes:
+      - ragflow_pg:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ragflow -d ragflow"]
+      interval: 3s
+      timeout: 3s
+      retries: 25
+
+  qdrant:
+    image: qdrant/qdrant:v1.13.4
+    ports:
+      - "127.0.0.1:16334:6333"
+    volumes:
+      - ragflow_qdrant:/qdrant/storage
+
+  api:
+    build: .
+    image: ragflow:dev
+    environment: *common-env
+    ports:
+      - "127.0.0.1:14100:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      qdrant:
+        condition: service_started
+
+volumes:
+  ragflow_pg:
+  ragflow_qdrant:
