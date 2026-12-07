@@ -2,9 +2,9 @@
 
 # RagFlow
 
-**Local evidence retrieval and answers with optional Ollama**
+**Local evidence retrieval and answers on GPU or CPU**
 
-Search [DocFlow](https://github.com/DenizEryilmaz/DocFlow) packages and trace each result to its PDF, page, and coordinates. Run retrieval and extractive answers on CPU, or connect a local LLM through Ollama for answer synthesis.
+Search [DocFlow](https://github.com/DenizEryilmaz/DocFlow) packages and trace each result to its PDF, page, and coordinates. The default setup runs on CPU. Optional neural search can use CUDA, and Ollama can generate answers with a local LLM on GPU or CPU.
 
 [![License](https://img.shields.io/badge/License-Apache_2.0-f59e0b.svg)](./LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.12%2B-3776ab.svg?logo=python&logoColor=white)](./pyproject.toml)
@@ -42,7 +42,7 @@ Retrieval and the default extractive answer mode run without a generative model.
 <details>
 <summary>Türkçe özet</summary>
 
-RagFlow, DocFlow paketlerini indeksleyip kaynak sayfasına dönebilen alıntılar üretir. Arama ve doğrudan kaynaktan alınan yanıtlar CPU’da çalışır. İsteğe bağlı Ollama bağlantısıyla seçilen kanıt parçalarından yerel bir LLM kullanarak yanıt üretilebilir.
+RagFlow, DocFlow paketlerini indeksleyip kaynak sayfasına dönebilen alıntılar üretir. Varsayılan akış CPU’da çalışır. Sinirsel arama etkinleştirildiğinde CUDA kullanılabilir. Ollama ile yerel LLM yanıtları GPU veya CPU üzerinde üretilebilir.
 
 </details>
 
