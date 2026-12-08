@@ -126,7 +126,20 @@ Revision and applicability filters use metadata supplied with the DocFlow packag
 
 Run `python -m pip install -e ".[dev]"` followed by `python -m pytest`. The [cross-service contract test](../tests/contract/test_agentflow_consumer.py) exercises DocFlow sync, citation previews, version filtering, and the AgentFlow adapter. To include it, place the DocFlow checkout beside RagFlow in a folder named `docflow` and install DocFlow with its `.[dev]` extras into the same environment.
 
-The [benchmark reports](../benchmarks/reports/) preserve earlier DocFlow retrieval experiments on VersionQA-Legal and ViDoRe V3 Industrial, along with claim-verification and provider experiments. They describe those original runs. Current RagFlow API and deployment performance still need a dedicated benchmark.
+The current RagFlow API has an [independent retrieval benchmark](../benchmarks/run_retrieval_api.py). It measures `/v1/retrieve` through the FastAPI ASGI interface with the local hybrid index. DocFlow creates the synthetic packages before the timed queries. The benchmark checks top-1 revision and answer text, citation bounding boxes, abstention for a missing document family, and denial of access from a different tenant.
+
+| Corpus | Queries per pass | First request p50 / p95 | Cached p50 / p95 | Correct top-1 with bbox |
+| --- | ---: | ---: | ---: | ---: |
+| [30 families, 60 packages](../benchmarks/reports/retrieval_api_30_families.json) | 60 | 1.267 / 1.937 ms | 0.542 / 0.776 ms | 60 / 60 |
+| [100 families, 200 packages](../benchmarks/reports/retrieval_api_100_families.json) | 200 | 1.257 / 1.686 ms | 0.504 / 0.603 ms | 200 / 200 |
+
+Each family contains two text PDFs with date ranges and distinct numeric evidence. Queries supply a family filter and alternate between current and historical lookup. The timings describe sequential in-process requests with a hash embedder and BM25. Network transport, Qdrant, OCR, model inference, throughput under concurrent clients, and production accuracy require separate measurements. The [earlier reports](../benchmarks/reports/) also retain the original DocFlow experiments on VersionQA-Legal and ViDoRe V3 Industrial.
+
+With RagFlow and DocFlow installed in the same environment, reproduce the current API measurement from the RagFlow root:
+
+```powershell
+python benchmarks/run_retrieval_api.py --families 100 --output benchmarks/local-retrieval-api.json
+```
 
 ## Deployment Settings
 

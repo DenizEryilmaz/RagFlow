@@ -1,0 +1,1108 @@
+{
+  "measured_at_utc": "2026-12-07T23:40:59.639130+00:00",
+  "python": "3.14.0",
+  "execution": "FastAPI ASGI transport, local hybrid index, synthetic text PDFs, no LLM",
+  "families": 30,
+  "packages": 60,
+  "sync_ms": 1414.177,
+  "groups": {
+    "first_request": {
+      "queries": 60,
+      "p50_ms": 1.267,
+      "p95_ms": 1.937,
+      "top1_correct": 60,
+      "top1_with_bbox": 60
+    },
+    "cached_request": {
+      "queries": 60,
+      "p50_ms": 0.542,
+      "p95_ms": 0.776,
+      "top1_correct": 60,
+      "top1_with_bbox": 60
+    }
+  },
+  "unknown_family_status": "insufficient_evidence",
+  "foreign_tenant_http_status": 404,
+  "samples": [
+    {
+      "pass": "first_request",
+      "family": "PUMP-0000",
+      "expected_revision": "R1",
+      "ms": 6.336,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0000",
+      "expected_revision": "R2",
+      "ms": 1.937,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0001",
+      "expected_revision": "R1",
+      "ms": 1.512,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0001",
+      "expected_revision": "R2",
+      "ms": 1.383,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0002",
+      "expected_revision": "R1",
+      "ms": 1.391,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0002",
+      "expected_revision": "R2",
+      "ms": 1.658,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0003",
+      "expected_revision": "R1",
+      "ms": 1.218,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0003",
+      "expected_revision": "R2",
+      "ms": 1.159,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0004",
+      "expected_revision": "R1",
+      "ms": 1.541,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0004",
+      "expected_revision": "R2",
+      "ms": 1.368,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0005",
+      "expected_revision": "R1",
+      "ms": 2.219,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0005",
+      "expected_revision": "R2",
+      "ms": 1.578,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0006",
+      "expected_revision": "R1",
+      "ms": 1.941,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0006",
+      "expected_revision": "R2",
+      "ms": 1.003,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0007",
+      "expected_revision": "R1",
+      "ms": 1.336,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0007",
+      "expected_revision": "R2",
+      "ms": 1.556,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0008",
+      "expected_revision": "R1",
+      "ms": 1.229,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0008",
+      "expected_revision": "R2",
+      "ms": 1.079,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0009",
+      "expected_revision": "R1",
+      "ms": 1.189,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0009",
+      "expected_revision": "R2",
+      "ms": 1.385,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0010",
+      "expected_revision": "R1",
+      "ms": 1.771,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0010",
+      "expected_revision": "R2",
+      "ms": 1.252,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0011",
+      "expected_revision": "R1",
+      "ms": 1.078,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0011",
+      "expected_revision": "R2",
+      "ms": 1.019,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0012",
+      "expected_revision": "R1",
+      "ms": 0.979,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0012",
+      "expected_revision": "R2",
+      "ms": 1.065,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0013",
+      "expected_revision": "R1",
+      "ms": 1.006,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0013",
+      "expected_revision": "R2",
+      "ms": 0.944,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0014",
+      "expected_revision": "R1",
+      "ms": 1.02,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0014",
+      "expected_revision": "R2",
+      "ms": 1.314,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0015",
+      "expected_revision": "R1",
+      "ms": 1.226,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0015",
+      "expected_revision": "R2",
+      "ms": 1.423,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0016",
+      "expected_revision": "R1",
+      "ms": 1.447,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0016",
+      "expected_revision": "R2",
+      "ms": 1.074,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0017",
+      "expected_revision": "R1",
+      "ms": 1.141,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0017",
+      "expected_revision": "R2",
+      "ms": 1.232,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0018",
+      "expected_revision": "R1",
+      "ms": 1.497,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0018",
+      "expected_revision": "R2",
+      "ms": 1.263,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0019",
+      "expected_revision": "R1",
+      "ms": 1.608,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0019",
+      "expected_revision": "R2",
+      "ms": 1.014,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0020",
+      "expected_revision": "R1",
+      "ms": 0.871,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0020",
+      "expected_revision": "R2",
+      "ms": 1.166,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0021",
+      "expected_revision": "R1",
+      "ms": 1.097,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0021",
+      "expected_revision": "R2",
+      "ms": 0.894,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0022",
+      "expected_revision": "R1",
+      "ms": 0.848,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0022",
+      "expected_revision": "R2",
+      "ms": 1.583,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0023",
+      "expected_revision": "R1",
+      "ms": 1.272,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0023",
+      "expected_revision": "R2",
+      "ms": 1.295,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0024",
+      "expected_revision": "R1",
+      "ms": 1.574,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0024",
+      "expected_revision": "R2",
+      "ms": 1.418,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0025",
+      "expected_revision": "R1",
+      "ms": 1.271,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0025",
+      "expected_revision": "R2",
+      "ms": 0.977,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0026",
+      "expected_revision": "R1",
+      "ms": 1.05,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0026",
+      "expected_revision": "R2",
+      "ms": 1.196,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0027",
+      "expected_revision": "R1",
+      "ms": 1.195,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0027",
+      "expected_revision": "R2",
+      "ms": 1.101,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0028",
+      "expected_revision": "R1",
+      "ms": 1.339,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0028",
+      "expected_revision": "R2",
+      "ms": 1.437,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0029",
+      "expected_revision": "R1",
+      "ms": 1.39,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "first_request",
+      "family": "PUMP-0029",
+      "expected_revision": "R2",
+      "ms": 1.544,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0000",
+      "expected_revision": "R1",
+      "ms": 0.656,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0000",
+      "expected_revision": "R2",
+      "ms": 0.652,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0001",
+      "expected_revision": "R1",
+      "ms": 0.801,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0001",
+      "expected_revision": "R2",
+      "ms": 0.493,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0002",
+      "expected_revision": "R1",
+      "ms": 0.453,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0002",
+      "expected_revision": "R2",
+      "ms": 0.451,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0003",
+      "expected_revision": "R1",
+      "ms": 0.463,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0003",
+      "expected_revision": "R2",
+      "ms": 0.487,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0004",
+      "expected_revision": "R1",
+      "ms": 0.464,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0004",
+      "expected_revision": "R2",
+      "ms": 0.732,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0005",
+      "expected_revision": "R1",
+      "ms": 0.575,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0005",
+      "expected_revision": "R2",
+      "ms": 0.589,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0006",
+      "expected_revision": "R1",
+      "ms": 0.533,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0006",
+      "expected_revision": "R2",
+      "ms": 0.538,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0007",
+      "expected_revision": "R1",
+      "ms": 0.528,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0007",
+      "expected_revision": "R2",
+      "ms": 0.505,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0008",
+      "expected_revision": "R1",
+      "ms": 0.945,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0008",
+      "expected_revision": "R2",
+      "ms": 0.588,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0009",
+      "expected_revision": "R1",
+      "ms": 0.474,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0009",
+      "expected_revision": "R2",
+      "ms": 0.453,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0010",
+      "expected_revision": "R1",
+      "ms": 0.648,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0010",
+      "expected_revision": "R2",
+      "ms": 0.551,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0011",
+      "expected_revision": "R1",
+      "ms": 0.58,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0011",
+      "expected_revision": "R2",
+      "ms": 0.577,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0012",
+      "expected_revision": "R1",
+      "ms": 0.574,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0012",
+      "expected_revision": "R2",
+      "ms": 0.619,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0013",
+      "expected_revision": "R1",
+      "ms": 0.484,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0013",
+      "expected_revision": "R2",
+      "ms": 0.467,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0014",
+      "expected_revision": "R1",
+      "ms": 0.473,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0014",
+      "expected_revision": "R2",
+      "ms": 0.488,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0015",
+      "expected_revision": "R1",
+      "ms": 0.451,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0015",
+      "expected_revision": "R2",
+      "ms": 0.438,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0016",
+      "expected_revision": "R1",
+      "ms": 0.596,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0016",
+      "expected_revision": "R2",
+      "ms": 0.566,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0017",
+      "expected_revision": "R1",
+      "ms": 0.622,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0017",
+      "expected_revision": "R2",
+      "ms": 0.521,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0018",
+      "expected_revision": "R1",
+      "ms": 0.551,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0018",
+      "expected_revision": "R2",
+      "ms": 0.443,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0019",
+      "expected_revision": "R1",
+      "ms": 0.485,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0019",
+      "expected_revision": "R2",
+      "ms": 0.516,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0020",
+      "expected_revision": "R1",
+      "ms": 0.473,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0020",
+      "expected_revision": "R2",
+      "ms": 0.556,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0021",
+      "expected_revision": "R1",
+      "ms": 0.518,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0021",
+      "expected_revision": "R2",
+      "ms": 0.487,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0022",
+      "expected_revision": "R1",
+      "ms": 0.781,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0022",
+      "expected_revision": "R2",
+      "ms": 0.672,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0023",
+      "expected_revision": "R1",
+      "ms": 0.612,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0023",
+      "expected_revision": "R2",
+      "ms": 0.561,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0024",
+      "expected_revision": "R1",
+      "ms": 0.776,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0024",
+      "expected_revision": "R2",
+      "ms": 0.501,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0025",
+      "expected_revision": "R1",
+      "ms": 0.545,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0025",
+      "expected_revision": "R2",
+      "ms": 0.511,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0026",
+      "expected_revision": "R1",
+      "ms": 0.488,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0026",
+      "expected_revision": "R2",
+      "ms": 0.569,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0027",
+      "expected_revision": "R1",
+      "ms": 0.489,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0027",
+      "expected_revision": "R2",
+      "ms": 0.472,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0028",
+      "expected_revision": "R1",
+      "ms": 0.597,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0028",
+      "expected_revision": "R2",
+      "ms": 0.665,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0029",
+      "expected_revision": "R1",
+      "ms": 0.734,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    },
+    {
+      "pass": "cached_request",
+      "family": "PUMP-0029",
+      "expected_revision": "R2",
+      "ms": 0.584,
+      "status": "ok",
+      "correct_top1": true,
+      "has_bbox": true
+    }
+  ]
+}

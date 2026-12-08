@@ -10,7 +10,7 @@ Search [DocFlow](https://github.com/DenizEryilmaz/DocFlow) packages and trace ea
 [![Python](https://img.shields.io/badge/Python-3.12%2B-3776ab.svg?logo=python&logoColor=white)](./pyproject.toml)
 [![CI](https://github.com/DenizEryilmaz/RagFlow/actions/workflows/ci.yml/badge.svg)](https://github.com/DenizEryilmaz/RagFlow/actions/workflows/ci.yml)
 
-[Quick Start](./docs/quick-start.md) · [Architecture](#architecture) · [Local LLM](#local-llm) · [OpenAPI](./docs/openapi.v1.json)
+[Quick Start](./docs/quick-start.md) · [Architecture](#architecture) · [Local LLM](#local-llm) · [API benchmark](#retrieval-api-benchmark) · [OpenAPI](./docs/openapi.v1.json)
 
 </div>
 
@@ -46,11 +46,22 @@ RagFlow, DocFlow paketlerini indeksleyip kaynak sayfasına dönebilen alıntıla
 
 </details>
 
+## Retrieval API benchmark
+
+The benchmark sends current and historical requests to `POST /v1/retrieve`. Each result is checked for the expected revision, quoted value, and page coordinates.
+
+| Synthetic corpus | Queries per pass | Correct top-1 with coordinates | First request p95 | Cached p95 |
+| --- | ---: | ---: | ---: | ---: |
+| [30 families / 60 PDFs](./benchmarks/reports/retrieval_api_30_families.json) | 60 | 60 / 60 | 1.94 ms | 0.78 ms |
+| [100 families / 200 PDFs](./benchmarks/reports/retrieval_api_100_families.json) | 200 | 200 / 200 | 1.69 ms | 0.60 ms |
+
+These are sequential in-process ASGI requests with a family filter and the local hybrid index. See the method for scope, isolation checks, and comparison with earlier retrieval experiments. [Method and reproduction](./docs/quick-start.md#validation)
+
 ## Documentation
 
 - [Quick start](./docs/quick-start.md) for the local demo, evidence retrieval, page previews, and Ollama configuration.
 - [OpenAPI specification](./docs/openapi.v1.json) and [Python HTTP client](./src/ragflow/integrations/client.py) for integration.
-- [Validation and benchmark provenance](./docs/quick-start.md#validation) for the cross-service tests and earlier DocFlow experiments.
+- [Validation and API benchmark](./docs/quick-start.md#validation) for cross-service tests, current and historical retrieval, citation checks, and earlier DocFlow experiments.
 
 The default API keeps the corpus catalog and index in memory. A restart clears both.
 
